@@ -5,7 +5,11 @@
 </p>
 
 <p align="center">
-  <img src="assets/project-architecture.png" alt="ROS 2 maze navigation system architecture" width="100%">
+  <img src="assets/project-cover-arabic.png" alt="غلاف مشروع التنقل الآلي باستخدام ROS 2" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/project-architecture-arabic.png" alt="المعمارية العربية لنظام التنقل الآلي في متاهة ROS 2" width="100%">
 </p>
 
 **Autonomous robot navigation in a simulated maze — ROS 2 Final Project**

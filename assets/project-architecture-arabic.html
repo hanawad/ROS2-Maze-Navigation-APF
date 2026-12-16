@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+*{box-sizing:border-box} body{margin:0;width:1280px;height:640px;font-family:"Noto Sans Arabic","Arial",sans-serif;background:#f8fafc} .header{height:82px;background:#0f172a;color:white;display:flex;align-items:center;padding:0 56px;font-size:28px;font-weight:700}.pipeline{height:250px;display:flex;direction:ltr;gap:28px;align-items:flex-start;padding:36px 42px}.card{width:206px;height:182px;background:white;border:2px solid;border-radius:18px;padding:18px;text-align:center}.card h3{direction:rtl;margin:0 0 34px;height:40px;line-height:40px;border-radius:11px;color:white;font-size:16px}.card b{display:block;direction:rtl;font-size:18px;margin:10px 0 12px;color:#334155}.card span{display:block;direction:rtl;font-size:14px;color:#64748b}.arrow{width:28px;height:182px;position:relative}.arrow:before{content:"";position:absolute;left:0;right:0;top:89px;height:5px;background:#94a3b8}.arrow:after{content:"";position:absolute;right:-2px;top:79px;border-left:10px solid #94a3b8;border-top:10px solid transparent;border-bottom:10px solid transparent}.lower-title{margin:0 42px 12px;font-size:20px;font-weight:700;color:#1e293b}.lower{direction:ltr;display:flex;gap:22px;padding:0 42px}.box{width:206px;height:240px;border:2px solid #cbd5e1;border-radius:16px;background:white;overflow:hidden}.box h3{direction:rtl;margin:0;height:52px;display:flex;align-items:center;justify-content:center;color:white;font-size:16px}.box p{direction:rtl;text-align:center;color:#475569;font-size:16px;line-height:2;margin:34px 8px}
+</style>
+</head>
+<body>
+<div class="header">معمارية نظام التنقل الآلي في متاهة — ROS 2</div>
+<div class="pipeline">
+<div class="card" style="border-color:#bfdbfe"><h3 style="background:#2563eb">المستشعرات</h3><b>LaserScan</b><span>قياس الموقع</span></div><div class="arrow"></div>
+<div class="card" style="border-color:#a7f3d0"><h3 style="background:#059669">عقدة ROS 2</h3><b>مخطط المتاهة</b><span>Python</span></div><div class="arrow"></div>
+<div class="card" style="border-color:#fca5a5"><h3 style="background:#e11d48">خوارزمية APF</h3><b>قوة جذب</b><span>قوة تنافر</span></div><div class="arrow"></div>
+<div class="card" style="border-color:#c4b5fd"><h3 style="background:#7c3aed">المتحكم</h3><b>الاتجاه</b><span>أوامر الحركة</span></div><div class="arrow"></div>
+<div class="card" style="border-color:#fcd34d"><h3 style="background:#d97706">المحاكاة</h3><b>Gazebo Harmonic</b><span>TurtleBot3</span></div>
+</div>
+<div class="lower-title">حلقة التحكم</div>
+<div class="lower">
+<div class="box"><h3 style="background:#22c55e">حالة الهدف</h3><p>البداية: (0.5, 0.5)<br>الهدف: (9.0, 9.0)</p></div>
+<div class="box"><h3 style="background:#2563eb">حقل الجهد</h3><p>قوة جذب + قوة تنافر<br>الهروب من الحد الأدنى</p></div>
+<div class="box"><h3 style="background:#e11d48">السرعة</h3><p>linear.x<br>angular.z</p></div>
+<div class="box"><h3 style="background:#7c3aed">التغذية الراجعة</h3><p>حالة القياس<br>مدى الليزر</p></div>
+<div class="box"><h3 style="background:#d97706">المنصة</h3><p>ROS 2 Jazzy<br>Gazebo Harmonic</p></div>
+</div>
+</body>
+</html>
