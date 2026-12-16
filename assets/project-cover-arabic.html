@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <style>
-*{box-sizing:border-box}body{margin:0;width:1280px;height:640px;overflow:hidden;font-family:"Noto Sans Arabic","Arial",sans-serif;background:linear-gradient(135deg,#0f172a,#1e3a5f);color:white}.circle{position:absolute;border-radius:50%}.circle1{width:430;height:430;right:-120;top:-170;background:rgba(34,197,94,.12)}.circle2{width:500;height:500;left:-230;bottom:-280;background:rgba(14,165,233,.12)}main{position:relative;text-align:center;padding-top:78px}.eyebrow{color:#6ee7b7;font-size:29px;font-weight:700}.title{font-size:52px;font-weight:800;margin:22px 0 12px}.subtitle{font-size:25px;color:#cbd5e1}.panel{direction:ltr;width:920px;height:230px;margin:60px auto 0;border-radius:24px;background:#f8fafc;display:flex;align-items:center;justify-content:center;gap:28px}.block{direction:rtl;width:240px;height:150px;border:2px solid #cbd5e1;border-radius:18px;background:white;padding:20px}.block h3{direction:rtl;margin:0;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:white;font-size:18px}.block p{direction:rtl;margin:22px 0 0;color:#334155;font-size:17px}.arrow{direction:ltr;width:28px;height:150px;position:relative}.arrow:before{content:"";position:absolute;left:0;right:0;top:73px;height:5px;background:#94a3b8}.arrow:after{content:"";position:absolute;right:-2px;top:63px;border-left:10px solid #94a3b8;border-top:10px solid transparent;border-bottom:10px solid transparent}
+*{box-sizing:border-box}body{margin:0;width:1280px;height:640px;overflow:hidden;font-family:"Noto Sans Arabic","Arial",sans-serif;background:linear-gradient(135deg,#0f172a,#1e3a5f);color:white}.circle{position:absolute;border-radius:50%}.circle1{width:430;height:430;right:-120;top:-170;background:rgba(34,197,94,.12)}.circle2{width:500;height:500;left:-230;bottom:-280;background:rgba(14,165,233,.12)}main{position:relative;height:640px;padding:48px 58px}.eyebrow{color:#6ee7b7;font-size:25px;font-weight:700;text-align:right}.title{font-size:46px;font-weight:800;margin:16px 0 8px;text-align:right}.subtitle{font-size:21px;color:#cbd5e1;text-align:right}.scene{direction:ltr;position:absolute;right:58px;bottom:38px;width:650px;height:392px;border:2px solid rgba(148,163,184,.7);border-radius:24px;background:#eaf0f5;box-shadow:0 22px 60px rgba(2,6,23,.38);overflow:hidden}.scene:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(100,116,139,.28) 1px,transparent 1px),linear-gradient(90deg,rgba(100,116,139,.28) 1px,transparent 1px);background-size:32px 32px;transform:perspective(260px) rotateX(12deg);transform-origin:bottom}.wall{position:absolute;background:#9a7a55;border:2px solid #7d6041;border-radius:7px;box-shadow:7px 8px 0 rgba(71,85,105,.18)}.w1{width:82px;height:300px;left:72px;top:68px}.w2{width:190px;height:54px;left:72px;top:68px}.w3{width:54px;height:210px;left:208px;top:68px}.w4{width:220px;height:54px;left:208px;top:224px}.w5{width:54px;height:230px;left:374px;top:48px}.w6{width:170px;height:54px;left:374px;top:224px}.w7{width:54px;height:150px;left:490px;top:224px}.route{position:absolute;left:130px;top:320px;width:390px;height:5px;background:#22d3ee;transform:rotate(-28deg);transform-origin:left center}.route:after{content:"";position:absolute;width:180px;height:5px;left:175px;top:-70px;background:#22d3ee;transform:rotate(-90deg);transform-origin:left center}.robot{position:absolute;left:118px;bottom:56px;width:86px;height:86px;border:7px solid #f8fafc;border-radius:50%;background:#38aee8;box-shadow:0 10px 20px rgba(15,23,42,.28)}.robot:before{content:"";position:absolute;width:58px;height:58px;left:7px;top:7px;border:3px solid #0ea5e9;border-radius:50%;background:#cbd5e1}.robot:after{content:"";position:absolute;width:0;height:0;right:-10px;top:31px;border-left:20px solid #22d3ee;border-top:11px solid transparent;border-bottom:11px solid transparent}.goal{position:absolute;right:48px;top:42px;width:58px;height:58px;border-radius:50%;background:#ef476f;color:white;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:24px;box-shadow:0 8px 18px rgba(239,71,111,.38)}.info{position:absolute;left:58px;bottom:74px;width:420px}.chips{display:flex;direction:ltr;gap:12px;margin-top:28px}.chip{height:38px;padding:0 18px;border:1px solid rgba(167,243,208,.32);border-radius:19px;background:rgba(30,64,83,.86);color:#a7f3d0;display:flex;align-items:center;font-size:14px;font-weight:700}.force{direction:ltr;width:340px;border-right:4px solid #10b981;padding:12px 18px 12px 0;text-align:right;color:#dbeafe;font-size:18px;margin-top:14px}
 </style>
 </head>
 <body>
@@ -12,10 +12,15 @@
 <div class="eyebrow">مشروع التنقل الآلي</div>
 <div class="title">التنقل في متاهة باستخدام ROS 2</div>
 <div class="subtitle">حقل الجهد الاصطناعي • Gazebo Harmonic • TurtleBot3 Burger</div>
-<div class="panel">
-<div class="block"><h3 style="background:#2563eb">المستشعرات</h3><p>LaserScan + Odometry</p></div><div class="arrow"></div>
-<div class="block"><h3 style="background:#059669">خوارزمية APF</h3><p>قوة جذب + قوة تنافر</p></div><div class="arrow"></div>
-<div class="block"><h3 style="background:#7c3aed">النتيجة</h3><p>تنقل آمن نحو الهدف</p></div>
+<div class="info">
+  <div class="force">قوة جذب باتجاه الهدف</div>
+  <div class="force">قوة تنافر لتجنب العوائق</div>
+  <div class="chips"><div class="chip">APF Planner</div><div class="chip">LaserScan + Odometry</div></div>
+</div>
+<div class="scene">
+  <div class="wall w1"></div><div class="wall w2"></div><div class="wall w3"></div>
+  <div class="wall w4"></div><div class="wall w5"></div><div class="wall w6"></div><div class="wall w7"></div>
+  <div class="route"></div><div class="robot"></div><div class="goal">G</div>
 </div>
 </main>
 </body>
